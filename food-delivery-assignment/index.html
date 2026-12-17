@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CraveBite - Discover the Best Restaurants Near You</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header & Navigation -->
+  <header class="site-header">
+    <div class="container header-container">
+      <a href="#home" class="brand-logo">Crave<span>Bite</span></a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#restaurants">Restaurants</a></li>
+          <li><a href="#offers">Offers</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button type="button" class="btn-login">Login</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Promotional Banner -->
+    <section id="home" class="promo-banner">
+      <div class="container banner-content">
+        <h1 class="banner-heading">Discover the Best Restaurants Near You</h1>
+        <p class="banner-subtitle">
+          Freshly prepared meals, verified customer ratings, superfast delivery, and daily savings delivered straight to your doorstep.
+        </p>
+        <a href="#restaurants" class="btn-explore">Explore Restaurants</a>
+      </div>
+    </section>
+
+    <!-- Restaurant Listing Section -->
+    <section id="restaurants" class="restaurants-section">
+      <div class="container">
+        <h2 class="section-heading">Popular Restaurants Near You</h2>
+
+        <div id="offers" class="restaurant-grid">
+          <!-- Card 1 -->
+          <article class="restaurant-card">
+            <div class="card-image-box">
+              <img src="images/indian.jpg" alt="Indian butter chicken thali with naan and biryani">
+              <span class="offer-badge">20% OFF</span>
+            </div>
+            <div class="card-content">
+              <h3>Spice Route Kitchen</h3>
+              <p class="food-category">Indian &bull; North Indian, Biryani</p>
+              <div class="card-meta">
+                <span class="rating">&#9733; 4.8</span>
+                <span>25&ndash;30 mins</span>
+                <span>Min. &#8377;199</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="restaurant-card">
+            <div class="card-image-box">
+              <img src="images/chinese.jpg" alt="Steaming Chinese noodles and chili dumplings">
+              <span class="offer-badge">Free Delivery</span>
+            </div>
+            <div class="card-content">
+              <h3>Wok &amp; Bamboo</h3>
+              <p class="food-category">Chinese &bull; Noodles, Dim Sum</p>
+              <div class="card-meta">
+                <span class="rating">&#9733; 4.6</span>
+                <span>30&ndash;35 mins</span>
+                <span>Min. &#8377;249</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="restaurant-card">
+            <div class="card-image-box">
+              <img src="images/italian.jpg" alt="Wood-fired Italian Margherita pizza with fresh basil">
+              <span class="offer-badge">Flat &#8377;120 OFF</span>
+            </div>
+            <div class="card-content">
+              <h3>Bella Napoli Pizzeria</h3>
+              <p class="food-category">Italian &bull; Wood-Fired Pizza, Pasta</p>
+              <div class="card-meta">
+                <span class="rating">&#9733; 4.7</span>
+                <span>25&ndash;35 mins</span>
+                <span>Min. &#8377;299</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="restaurant-card">
+            <div class="card-image-box">
+              <img src="images/fastfood.jpg" alt="Double cheeseburger with crispy golden fries">
+              <span class="offer-badge">Buy 1 Get 1</span>
+            </div>
+            <div class="card-content">
+              <h3>Burger Barn Express</h3>
+              <p class="food-category">Fast Food &bull; Burgers, Fries</p>
+              <div class="card-meta">
+                <span class="rating">&#9733; 4.5</span>
+                <span>20&ndash;25 mins</span>
+                <span>Min. &#8377;149</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 5 -->
+          <article class="restaurant-card">
+            <div class="card-image-box">
+              <img src="images/southindian.jpg" alt="Crispy South Indian masala dosa with sambar and chutney">
+              <span class="offer-badge">15% OFF</span>
+            </div>
+            <div class="card-content">
+              <h3>Dosa Courtyard</h3>
+              <p class="food-category">South Indian &bull; Dosa, Idli, Coffee</p>
+              <div class="card-meta">
+                <span class="rating">&#9733; 4.9</span>
+                <span>20&ndash;30 mins</span>
+                <span>Min. &#8377;129</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 6 -->
+          <article class="restaurant-card">
+            <div class="card-image-box">
+              <img src="images/streetfood.jpg" alt="Chefs grilling street tacos and skewers at an outdoor grill">
+              <span class="offer-badge">Free Drink</span>
+            </div>
+            <div class="card-content">
+              <h3>Street Grill &amp; Tacos</h3>
+              <p class="food-category">Street Food &bull; Tacos, Skewers</p>
+              <div class="card-meta">
+                <span class="rating">&#9733; 4.6</span>
+                <span>30&ndash;40 mins</span>
+                <span>Min. &#8377;199</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer id="contact" class="site-footer">
+    <div class="container footer-content">
+      <p><strong>CraveBite</strong> &mdash; Fresh food delivered fast across your city.</p>
+      <p class="footer-contact">Support: support@cravebite.in | +91 98765 43210</p>
+      <p class="copyright">&copy; 2026 CraveBite Food Delivery. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
+
