@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MediNearby — 18-Minute Medicine Delivery from Nearby Licensed Pharmacies</title>
+  <meta name="description" content="Get your prescribed medicines delivered in 18 minutes from a licensed pharmacy within 5 km. Order the exact brand you need, or optionally compare same-salt alternatives, with 4-digit OTP delivery.">
+  <meta name="author" content="Hitagya Jain">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0D261F">
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="MediNearby — Same Salt, Local Stock, Verified Delivery">
+  <meta property="og:description" content="Compare identical active-salt generics against branded medicine prices and check live stock at licensed pharmacies near you. Join the early access waitlist.">
+  <meta property="og:image" content="icons/icon-512.png">
+  <meta property="og:locale" content="en_IN">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="MediNearby — Same Salt, Local Stock, Verified Delivery">
+  <meta name="twitter:description" content="Compare identical active-salt generics against branded MRP and order from nearby licensed pharmacies with OTP-verified delivery.">
+  <meta name="twitter:image" content="icons/icon-512.png">
+
+  <!-- Favicons -->
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="icons/icon-192.png" sizes="192x192" type="image/png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="wordmark" aria-label="MediNearby home">
+        <span class="wordmark-mark" aria-hidden="true"></span>
+        <span>MediNearby</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <a href="#waitlist" class="nav-link" data-cta-location="nav">Join waitlist</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section id="top" class="section hero-band">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <div class="eyebrow-row">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <p class="eyebrow">Early Access &middot; India</p>
+            </div>
+            <h1 class="hero-title">
+              Get the medicines you need delivered in <em>18 minutes</em>.
+            </h1>
+            <p class="hero-subhead">
+              Order directly from licensed neighborhood pharmacies within 5 km with live shelf stock and 4-digit OTP delivery. Want to compare? We also list same-salt alternatives alongside every original medicine.
+            </p>
+
+            <div id="waitlist" class="signup-anchor">
+              <form class="waitlist-form" data-form-location="hero" novalidate>
+                <div class="selected-plan-note" data-plan-indicator hidden>
+                  <span>Selected interest: <strong data-plan-label></strong></span>
+                  <button type="button" class="clear-plan-btn" data-clear-plan aria-label="Clear selected pricing plan">Clear</button>
+                </div>
+
+                <div class="form-row">
+                  <div class="field-wrap">
+                    <label for="hero-email" class="visually-hidden">Email address</label>
+                    <input
+                      id="hero-email"
+                      name="email"
+                      type="email"
+                      inputmode="email"
+                      autocomplete="email"
+                      placeholder="you@example.com"
+                      required
+                      aria-describedby="hero-email-error hero-microcopy"
+                      data-email-input
+                    >
+                  </div>
+                  <button type="submit" class="btn-primary btn-on-dark" data-cta-location="hero" data-submit-btn>
+                    Join waitlist
+                  </button>
+                </div>
+
+                <!-- Spam honeypot -->
+                <div class="hp-field" aria-hidden="true">
+                  <label for="hero-company-website">Leave this blank</label>
+                  <input id="hero-company-website" name="company_website" type="text" tabindex="-1" autocomplete="off" data-honeypot>
+                </div>
+
+                <p id="hero-email-error" class="form-error" role="alert" aria-live="polite" hidden></p>
+                <p id="hero-microcopy" class="form-microcopy">No spam. Early access only.</p>
+              </form>
+
+              <!-- Waitlist confirmation & follow-up question -->
+              <div class="thank-you-panel" data-thank-you hidden aria-live="polite">
+                <p class="thank-you-title">You are on the early access list.</p>
+                <p class="thank-you-meta">
+                  We recorded <strong data-saved-email></strong><span data-saved-plan-wrap hidden> with interest in <strong data-saved-plan></strong></span>.
+                </p>
+
+                <div class="survey-box" data-survey-box>
+                  <p class="survey-question" id="hero-survey-label">What would you mainly use this for?</p>
+                  <div class="survey-options" role="group" aria-labelledby="hero-survey-label">
+                    <button type="button" class="survey-option" data-survey-option="Fast 18-min medicine delivery">
+                      Fast 18-minute delivery when someone at home needs medicine
+                    </button>
+                    <button type="button" class="survey-option" data-survey-option="Monthly chronic-care refills">
+                      Monthly refills for ongoing prescriptions (BP, diabetes, gastric)
+                    </button>
+                    <button type="button" class="survey-option" data-survey-option="Check nearby pharmacy stock">
+                      Checking live stock at nearby licensed pharmacies
+                    </button>
+                    <button type="button" class="survey-option" data-survey-option="Optional same-salt comparison">
+                      Comparing optional same-salt alternatives to save on bills
+                    </button>
+                    <button type="button" class="survey-option" data-survey-option="Other">
+                      Other
+                    </button>
+                  </div>
+                  <div class="survey-other-wrap" data-survey-other-wrap hidden>
+                    <label for="hero-survey-other" class="visually-hidden">Tell us briefly (optional)</label>
+                    <input id="hero-survey-other" type="text" maxlength="140" placeholder="Optional: tell us what you need..." data-survey-other-input>
+                    <button type="button" class="btn-secondary" data-survey-other-submit>Save answer</button>
+                  </div>
+                  <p class="survey-status" data-survey-status hidden></p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive medicine preview -->
+          <aside class="hero-demo-wrap" aria-label="Interactive medicine delivery and optional alternative preview">
+            <div class="demo-card">
+              <div class="demo-card-header">
+                <span class="demo-tag">Local delivery &amp; medicine preview</span>
+                <span class="demo-badge" data-demo-rx>Schedule-H Rx</span>
+              </div>
+
+              <div class="demo-search-row">
+                <label for="demo-search-input" class="visually-hidden">Search a medicine</label>
+                <input
+                  id="demo-search-input"
+                  type="text"
+                  class="demo-search-input"
+                  placeholder="Search a medicine (e.g. Augmentin, Telma, Dolo)..."
+                  data-demo-search
+                >
+              </div>
+
+              <div class="demo-tabs" role="tablist" aria-label="Sample prescribed medicines">
+                <button type="button" class="demo-tab is-active" role="tab" aria-selected="true" data-demo-key="augmentin">Augmentin 625</button>
+                <button type="button" class="demo-tab" role="tab" aria-selected="false" data-demo-key="telma">Telma 40</button>
+                <button type="button" class="demo-tab" role="tab" aria-selected="false" data-demo-key="pand">Pan-D PR</button>
+                <button type="button" class="demo-tab" role="tab" aria-selected="false" data-demo-key="dolo">Dolo 650</button>
+                <button type="button" class="demo-tab" role="tab" aria-selected="false" data-demo-key="azithral">Azithral 500</button>
+              </div>
+
+              <div class="demo-composition">
+                <div class="demo-comp-top">
+                  <span class="demo-comp-label">Composition &amp; pack qty</span>
+                  <div class="demo-qty-group" role="group" aria-label="Pack quantity multiplier">
+                    <button type="button" class="demo-qty-btn is-active" data-demo-qty="1">1 pack</button>
+                    <button type="button" class="demo-qty-btn" data-demo-qty="3">3 packs</button>
+                  </div>
+                </div>
+                <p class="demo-comp-value" data-demo-salt>Amoxicillin 500mg + Clavulanic Acid 125mg</p>
+                <p class="demo-comp-meta" data-demo-release>Tablet &middot; Standard release &middot; Verify strip label</p>
+              </div>
+
+              <div class="demo-compare" role="group" aria-label="Choose original medicine or optional alternative">
+                <button type="button" class="demo-row demo-row-branded is-chosen" data-demo-choice="original" aria-pressed="true">
+                  <div class="demo-row-main">
+                    <div class="demo-row-head">
+                      <div>
+                        <span class="demo-row-kicker">Your requested medicine</span>
+                        <strong class="demo-row-name" data-demo-brand-name>Augmentin 625 Duo</strong>
+                        <span class="demo-row-sub" data-demo-brand-maker>GSK &middot; Strip of 10</span>
+                      </div>
+                      <div class="demo-price-block">
+                        <span class="demo-price-primary" data-demo-brand-price>&#8377;223</span>
+                        <span class="demo-choice-tag" data-demo-orig-tag>Selected</span>
+                      </div>
+                    </div>
+                  </div>
+                </button>
+
+                <button type="button" class="demo-row demo-row-generic" data-demo-choice="alternative" aria-pressed="false">
+                  <div class="demo-row-main">
+                    <div class="demo-row-head">
+                      <div>
+                        <span class="demo-row-kicker">Optional same-salt alternative</span>
+                        <strong class="demo-row-name" data-demo-gen-name>Moxikind-CV 625</strong>
+                        <span class="demo-row-sub" data-demo-gen-maker>Mankind Pharma &middot; Same active salt</span>
+                      </div>
+                      <div class="demo-price-block">
+                        <span class="demo-price-accent" data-demo-gen-price>&#8377;95</span>
+                        <span class="demo-saving-pill" data-demo-saving>Save &#8377;128 (57%)</span>
+                      </div>
+                    </div>
+                    <div class="price-track" aria-hidden="true">
+                      <div class="price-fill price-fill-generic" data-demo-bar style="width: 43%"></div>
+                    </div>
+                  </div>
+                </button>
+              </div>
+
+              <div class="demo-footer">
+                <div>
+                  <span class="demo-store-label">Dispatched from nearby licensed store</span>
+                  <p class="demo-store-name" data-demo-store>Apollo Pharmacy 24x7 &middot; 1.1 km</p>
+                </div>
+                <div class="demo-delivery-pills">
+                  <span class="demo-eta-pill" data-demo-eta>14 min ETA</span>
+                  <span class="demo-stock-pill" data-demo-stock>42 strips</span>
+                </div>
+              </div>
+              <div class="demo-dispatch-bar" aria-label="4-stage OTP delivery workflow">
+                <span>1. Placed</span>
+                <span aria-hidden="true">&rarr;</span>
+                <span>2. Rx &amp; Batch Check</span>
+                <span aria-hidden="true">&rarr;</span>
+                <span>3. Rider Out</span>
+                <span aria-hidden="true">&rarr;</span>
+                <span>4. 4-Digit OTP</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Highlights strip -->
+    <section class="proof-band" aria-label="Key product benchmarks">
+      <div class="container">
+        <div class="proof-strip">
+          <div class="proof-item">
+            <span class="proof-value">18 min</span>
+            <span class="proof-label">Target hyperlocal delivery from licensed chemists within 5 km</span>
+          </div>
+          <div class="proof-item">
+            <span class="proof-value">4-digit OTP</span>
+            <span class="proof-label">Verified doorstep handoff after batch, seal, and Rx check</span>
+          </div>
+          <div class="proof-item">
+            <span class="proof-value">Your choice</span>
+            <span class="proof-label">Order the exact brand you asked for, or compare same-salt options</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Problem & prescription preview -->
+    <section class="section reveal" aria-labelledby="problem-heading">
+      <div class="container">
+        <div class="problem-grid">
+          <div>
+            <p class="section-label">The problem</p>
+            <h2 id="problem-heading" class="section-title">When someone needs medicine urgently, waiting or calling around hurts.</h2>
+            <p class="prose-block problem-copy">
+              When someone at home spikes a fever at 10 PM or runs out of daily blood-pressure tablets, calling three neighborhood chemists to ask who holds stock—or waiting until tomorrow for a warehouse courier—wastes critical hours. And when a prescribed brand is expensive or out of stock, most apps give you no clear way to see verified same-salt options side by side.
+            </p>
+          </div>
+
+          <div class="rx-decoder-card" aria-label="Interactive prescription transcription example">
+            <div class="rx-decoder-top">
+              <span class="rx-decoder-label">Example Rx line</span>
+              <button type="button" class="rx-toggle-btn" data-rx-toggle aria-pressed="false">
+                Show structured breakdown
+              </button>
+            </div>
+            <div class="rx-slip" data-rx-view="raw">
+              <p class="rx-slip-hand">1. Tab. Telma 40  1-0-0  x 30d</p>
+              <p class="rx-slip-hand">2. Cap. Pan-D PR  1-0-0  AC (b/f)</p>
+              <p class="rx-slip-note">Handwritten shorthand &middot; Hard to verify salt, release type, or substitute price at the counter.</p>
+            </div>
+            <div class="rx-parsed" data-rx-view="parsed" hidden>
+              <div class="rx-parsed-row">
+                <span class="rx-parsed-med">Telma 40 &rarr; Telmisartan 40mg (In stock: 50 strips)</span>
+                <span class="rx-parsed-meta">Order Telma 40 (&#8377;245) &middot; Optional same-salt: Telmikind 40 (&#8377;65)</span>
+              </div>
+              <div class="rx-parsed-row">
+                <span class="rx-parsed-med">Pan-D PR &rarr; Pantoprazole 40mg + Domperidone 30mg (In stock: 64 strips)</span>
+                <span class="rx-parsed-meta">Order Pan-D PR (&#8377;199) &middot; Modified Release &middot; Pharmacist review required</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section class="section section-ruled reveal" aria-labelledby="how-heading">
+      <div class="container">
+        <p class="section-label">How it works</p>
+        <h2 id="how-heading" class="section-title">Three steps from local shelf to your doorstep.</h2>
+        <ol class="steps-list">
+          <li class="step-item">
+            <div class="step-head">
+              <span class="step-number">01</span>
+              <span class="step-tag">Local stock &amp; Rx</span>
+            </div>
+            <h3 class="step-title">Find your medicine at nearby stores</h3>
+            <p class="step-desc">
+              Search the exact medicine you need or upload a prescription photo to check live shelf stock across licensed chemists within 1.5&ndash;5 km.
+            </p>
+          </li>
+          <li class="step-item">
+            <div class="step-head">
+              <span class="step-number">02</span>
+              <span class="step-tag">Your choice</span>
+            </div>
+            <h3 class="step-title">Order the original, or view alternatives</h3>
+            <p class="step-desc">
+              Add your prescribed brand directly. Right underneath, we optionally list matching same-salt alternatives so you can compare price and release type if you choose.
+            </p>
+          </li>
+          <li class="step-item">
+            <div class="step-head">
+              <span class="step-number">03</span>
+              <span class="step-tag">18-min OTP drop</span>
+            </div>
+            <h3 class="step-title">Pharmacist review &amp; 18-minute OTP delivery</h3>
+            <p class="step-desc">
+              The store pharmacist verifies Schedule-H prescriptions and batch expiry, seals the pack, and dispatches a local rider who closes delivery only with your 4-digit OTP.
+            </p>
+          </li>
+        </ol>
+
+        <!-- Dispatch tracker preview -->
+        <div class="delivery-showcase" aria-label="Interactive hyperlocal delivery and OTP tracker preview">
+          <div class="delivery-showcase-head">
+            <div>
+              <span class="demo-tag">Hyperlocal dispatch preview</span>
+              <h3 class="delivery-showcase-title">Follow every minute from pharmacy counter to doorstep</h3>
+            </div>
+            <div class="delivery-radius-group" role="group" aria-label="Filter stores by radius">
+              <button type="button" class="demo-qty-btn is-active" data-radius-btn="2.5">Within 2.5 km (2 stores)</button>
+              <button type="button" class="demo-qty-btn" data-radius-btn="5">Within 5 km (4 stores)</button>
+            </div>
+          </div>
+
+          <div class="delivery-showcase-grid">
+            <div class="delivery-stages-col">
+              <div class="delivery-stage-tabs" role="tablist" aria-label="Order fulfillment stages">
+                <button type="button" class="delivery-stage-btn is-active" role="tab" aria-selected="true" data-stage="1">
+                  <span class="stage-step">Step 1</span>
+                  <span class="stage-name">Order Placed</span>
+                </button>
+                <button type="button" class="delivery-stage-btn" role="tab" aria-selected="false" data-stage="2">
+                  <span class="stage-step">Step 2</span>
+                  <span class="stage-name">Rx &amp; Strip Verified</span>
+                </button>
+                <button type="button" class="delivery-stage-btn" role="tab" aria-selected="false" data-stage="3">
+                  <span class="stage-step">Step 3</span>
+                  <span class="stage-name">Rider En Route</span>
+                </button>
+                <button type="button" class="delivery-stage-btn" role="tab" aria-selected="false" data-stage="4">
+                  <span class="stage-step">Step 4</span>
+                  <span class="stage-name">OTP Verified Drop</span>
+                </button>
+              </div>
+
+              <div class="delivery-stage-detail" aria-live="polite">
+                <div class="stage-detail-top">
+                  <span class="stage-badge" data-stage-badge>0–2 mins</span>
+                  <span class="stage-otp-chip">Delivery OTP: <strong data-stage-otp>4928</strong></span>
+                </div>
+                <h4 class="stage-detail-title" data-stage-title>Routed to nearest in-stock chemist</h4>
+                <p class="stage-detail-desc" data-stage-desc>
+                  Order MN-88412 is assigned to Apollo Pharmacy 24x7 (1.1 km away) with real-time strip reservation and prescription attachment queued for Dr. Rakesh Verma (B.Pharm).
+                </p>
+              </div>
+            </div>
+
+            <div class="delivery-stores-col">
+              <span class="demo-comp-label">Sample partner network by distance</span>
+              <ul class="delivery-store-list" data-store-list>
+                <li class="delivery-store-item" data-store-dist="1.1">
+                  <div>
+                    <strong class="store-item-name">Apollo Pharmacy 24x7</strong>
+                    <span class="store-item-meta">License DL-HR-2026-8821 &middot; 1.1 km</span>
+                  </div>
+                  <span class="store-item-eta">14 mins</span>
+                </li>
+                <li class="delivery-store-item" data-store-dist="2.2">
+                  <div>
+                    <strong class="store-item-name">MedPlus Wellness Hub</strong>
+                    <span class="store-item-meta">License DL-HR-2025-4410 &middot; 2.2 km</span>
+                  </div>
+                  <span class="store-item-eta">22 mins</span>
+                </li>
+                <li class="delivery-store-item" data-store-dist="3.4" hidden>
+                  <div>
+                    <strong class="store-item-name">Jan Aushadhi Kendra (Govt)</strong>
+                    <span class="store-item-meta">License PMBJK-GOV-092 &middot; 3.4 km</span>
+                  </div>
+                  <span class="store-item-eta">30 mins</span>
+                </li>
+                <li class="delivery-store-item" data-store-dist="4.8" hidden>
+                  <div>
+                    <strong class="store-item-name">Sanjivani Medicos &amp; Surgical</strong>
+                    <span class="store-item-meta">License DL-HR-2024-1920 &middot; 4.8 km</span>
+                  </div>
+                  <span class="store-item-eta">38 mins</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Service scope -->
+    <section class="section sand-band reveal" aria-labelledby="specifics-heading">
+      <div class="container">
+        <p class="section-label">Specifics</p>
+        <h2 id="specifics-heading" class="section-title">Clear boundaries before you sign up.</h2>
+
+        <div class="specifics-grid">
+          <div class="specifics-col specifics-col-highlight">
+            <h3 class="col-title">What you get</h3>
+            <ul class="plain-list">
+              <li>18-minute target delivery from licensed neighborhood pharmacies within 1.5&ndash;5 km.</li>
+              <li>Your exact requested brand shown first, plus optional same-salt alternatives underneath.</li>
+              <li>Prescription transcription with pharmacist batch, seal, and expiry check before dispatch.</li>
+              <li>4-digit OTP Proof-of-Delivery with UPI or Cash on Delivery after inspecting your pack.</li>
+            </ul>
+          </div>
+
+          <div class="specifics-col specifics-col-dark-rule">
+            <h3 class="col-title">Who it is for</h3>
+            <ul class="plain-list">
+              <li>Households needing fast delivery for sudden fever, infection, or late-evening medicine runs.</li>
+              <li>Families managing recurring monthly medicines for blood pressure, diabetes, or acidity.</li>
+              <li>Patients who want live nearby chemist availability — plus optional salt price visibility.</li>
+            </ul>
+          </div>
+
+          <div class="specifics-col specifics-col-muted">
+            <h3 class="col-title">What it is not</h3>
+            <ul class="plain-list">
+              <li>Not a medical diagnostic tool or a replacement for your doctor or pharmacist.</li>
+              <li>Not an automatic generic swapper — sustained or delayed-release packs are flagged, and bio-equivalence is never assumed.</li>
+              <li>Not a way to bypass prescription rules for Schedule-H medicines.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="section reveal" aria-labelledby="pricing-heading">
+      <div class="container">
+        <p class="section-label">Pricing test</p>
+        <h2 id="pricing-heading" class="section-title">What would you expect to pay once we launch in your neighborhood?</h2>
+        <p class="prose-block section-intro">
+          Click a tier below to tell us what feels fair. It records your preference and jumps back to the waitlist — no card required, nothing charged.
+        </p>
+
+        <div class="pricing-grid" role="group" aria-label="Monthly plan preference">
+          <button type="button" class="plan-card" data-plan="Free (Pay per order)">
+            <div>
+              <div class="plan-top">
+                <span class="plan-name">Pay per order</span>
+                <span class="plan-price">&#8377;0 <span class="plan-period">/ month</span></span>
+              </div>
+              <p class="plan-desc">
+                Standard local delivery fee per order. Full access to salt comparisons, nearby stock lookup, and prescription transcription.
+              </p>
+            </div>
+            <span class="plan-action">Choose Free tier &rarr;</span>
+          </button>
+
+          <button type="button" class="plan-card plan-card-featured" data-plan="Care Plus (₹99/mo)">
+            <div>
+              <span class="plan-popular">Most practical for monthly refills</span>
+              <div class="plan-top">
+                <span class="plan-name">Care Plus</span>
+                <span class="plan-price">&#8377;99 <span class="plan-period">/ month</span></span>
+              </div>
+              <p class="plan-desc">
+                Zero delivery fees on orders above &#8377;199, monthly chronic-refill reminders, and priority stock checks across nearby stores.
+              </p>
+            </div>
+            <span class="plan-action">Choose Care Plus &rarr;</span>
+          </button>
+
+          <button type="button" class="plan-card" data-plan="Family Plan (₹249/mo)">
+            <div>
+              <div class="plan-top">
+                <span class="plan-name">Family Plan</span>
+                <span class="plan-price">&#8377;249 <span class="plan-period">/ month</span></span>
+              </div>
+              <p class="plan-desc">
+                Shared medicine cabinet for up to 4 family members, scheduled monthly pack refills, and direct pharmacist call coordination.
+              </p>
+            </div>
+            <span class="plan-action">Choose Family Plan &rarr;</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section white-band reveal" aria-labelledby="faq-heading">
+      <div class="container">
+        <p class="section-label">Questions</p>
+        <h2 id="faq-heading" class="section-title">Honest answers to common objections.</h2>
+
+        <div class="faq-list">
+          <details class="faq-item" data-faq-question="How does 18-minute delivery and OTP verification work?">
+            <summary class="faq-summary">
+              <span>How does 18-minute delivery and 4-digit OTP verification work?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                Orders route directly to the closest licensed pharmacy within 1.5 to 5 km that holds stock — not a distant dark warehouse. The store pharmacist checks prescription compliance and batch expiry, hands the sealed pack to a local rider, and your order is only marked delivered when you confirm the 4-digit OTP at your door (with pay-on-delivery after OTP check supported).
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item" data-faq-question="Can I order the exact prescribed brand without switching?">
+            <summary class="faq-summary">
+              <span>Can I order the exact brand prescribed, or do I have to switch to an alternative?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                You always see and can order the exact brand you searched or had prescribed first. Same-salt alternatives are shown alongside as an optional choice — never forced or swapped automatically. If you do choose an alternative, we display its active salt, strength, and release profile so you and the pharmacist can verify it first.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item" data-faq-question="How reliable is the prescription scanner on messy handwriting?">
+            <summary class="faq-summary">
+              <span>How reliable is the prescription scanner on messy handwriting?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                No AI reads every doctor's handwriting cleanly. Whenever text is ambiguous, our reader marks it as unclear instead of guessing a drug or dose, and requires you to match the line against an explicit product before it ever reaches a cart. A registered pharmacist checks the original image before dispensing.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item" data-faq-question="Can I order Schedule-H antibiotics or BP meds without a prescription?">
+            <summary class="faq-summary">
+              <span>Can I order Schedule-H antibiotics or BP meds without a prescription?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                No. Schedule-H medicines legally require a valid prescription verified by a licensed pharmacist. If you do not have one handy at checkout, you can request a doctor consultation callback where eligible, rather than bypassing the check.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item" data-faq-question="Which cities are live right now?">
+            <summary class="faq-summary">
+              <span>Which cities are live right now?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                Right now MediNearby is a working interactive prototype modeled around licensed local chemists in Haryana / Delhi-NCR. We are using this waitlist to measure real demand and decide which pin codes and pharmacy partners to bring online first.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item" data-faq-question="What happens after I leave my email?">
+            <summary class="faq-summary">
+              <span>What happens after I leave my email?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                We store your email, the pricing tier you clicked (if any), and your optional use-case answer so we can invite early testers neighborhood by neighborhood. You will not receive marketing newsletters.
+              </p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="section final-band reveal" aria-labelledby="final-cta-heading">
+      <div class="container">
+        <div class="final-cta-card">
+          <p class="section-label">Early access</p>
+          <h2 id="final-cta-heading" class="section-title">Help us bring 18-minute local medicine delivery to your pin code.</h2>
+          <p class="prose-block section-intro">
+            Leave your email and we will write only when onboarding opens in your area.
+          </p>
+
+          <div class="signup-anchor">
+            <form class="waitlist-form" data-form-location="final" novalidate>
+              <div class="selected-plan-note" data-plan-indicator hidden>
+                <span>Selected interest: <strong data-plan-label></strong></span>
+                <button type="button" class="clear-plan-btn" data-clear-plan aria-label="Clear selected pricing plan">Clear</button>
+              </div>
+
+              <div class="form-row">
+                <div class="field-wrap">
+                  <label for="final-email" class="visually-hidden">Email address</label>
+                  <input
+                    id="final-email"
+                    name="email"
+                    type="email"
+                    inputmode="email"
+                    autocomplete="email"
+                    placeholder="you@example.com"
+                    required
+                    aria-describedby="final-email-error final-microcopy"
+                    data-email-input
+                  >
+                </div>
+                <button type="submit" class="btn-primary btn-on-dark" data-cta-location="final" data-submit-btn>
+                  Join waitlist
+                </button>
+              </div>
+
+              <!-- Spam honeypot -->
+              <div class="hp-field" aria-hidden="true">
+                <label for="final-company-website">Leave this blank</label>
+                <input id="final-company-website" name="company_website" type="text" tabindex="-1" autocomplete="off" data-honeypot>
+              </div>
+
+              <p id="final-email-error" class="form-error" role="alert" aria-live="polite" hidden></p>
+              <p id="final-microcopy" class="form-microcopy">No spam. Early access only.</p>
+            </form>
+
+            <!-- Waitlist confirmation & follow-up question -->
+            <div class="thank-you-panel" data-thank-you hidden aria-live="polite">
+              <p class="thank-you-title">You are on the early access list.</p>
+              <p class="thank-you-meta">
+                We recorded <strong data-saved-email></strong><span data-saved-plan-wrap hidden> with interest in <strong data-saved-plan></strong></span>.
+              </p>
+
+              <div class="survey-box" data-survey-box>
+                <p class="survey-question" id="final-survey-label">What would you mainly use this for?</p>
+                  <div class="survey-options" role="group" aria-labelledby="final-survey-label">
+                    <button type="button" class="survey-option" data-survey-option="Fast 18-min medicine delivery">
+                      Fast 18-minute delivery when someone at home needs medicine
+                    </button>
+                    <button type="button" class="survey-option" data-survey-option="Monthly chronic-care refills">
+                      Monthly refills for ongoing prescriptions (BP, diabetes, gastric)
+                    </button>
+                    <button type="button" class="survey-option" data-survey-option="Check nearby pharmacy stock">
+                      Checking live stock at nearby licensed pharmacies
+                    </button>
+                    <button type="button" class="survey-option" data-survey-option="Optional same-salt comparison">
+                      Comparing optional same-salt alternatives to save on bills
+                    </button>
+                    <button type="button" class="survey-option" data-survey-option="Other">
+                      Other
+                    </button>
+                  </div>
+                <div class="survey-other-wrap" data-survey-other-wrap hidden>
+                  <label for="final-survey-other" class="visually-hidden">Tell us briefly (optional)</label>
+                  <input id="final-survey-other" type="text" maxlength="140" placeholder="Optional: tell us what you need..." data-survey-other-input>
+                  <button type="button" class="btn-secondary" data-survey-other-submit>Save answer</button>
+                </div>
+                <p class="survey-status" data-survey-status hidden></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-contact">
+        Questions or pharmacy partnerships: <a href="mailto:hello@medinearby.in">hello@medinearby.in</a>
+      </p>
+      <p class="footer-privacy">
+        Privacy: We respect Do Not Track, run no ad retargeting pixels, and never sell or share waitlist emails.
+      </p>
+      <p class="footer-privacy">
+        Built by Hitagya Jain.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
