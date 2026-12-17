@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Hitagya Jain">
+  <title>ExploreX - Travel &amp; Adventure</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation bar -->
+  <header class="navbar">
+    <a href="#home" class="logo">Explore<span>X</span></a>
+
+    <nav aria-label="Primary">
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#destinations">Destinations</a></li>
+        <li><a href="#packages">Packages</a></li>
+        <li><a href="#about">About Us</a></li>
+      </ul>
+    </nav>
+
+    <a href="#destinations" class="btn-nav">Explore Now</a>
+  </header>
+
+  <main>
+    <!-- Hero section -->
+    <section id="home" class="hero">
+      <div class="hero-text">
+        <p class="hero-tagline">EXPLORE THE WORLD</p>
+        <h1 class="hero-heading">Discover Your <span>Next Adventure</span></h1>
+        <p class="hero-desc">
+          Plan unforgettable getaways across mountains, beaches, and historic cities with curated travel packages, local guides, and effortless booking.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#destinations" class="btn-primary">Explore Destinations</a>
+          <a href="#packages" class="btn-outline">View Packages</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-item">
+            <strong>50+</strong>
+            <span>Destinations</span>
+          </div>
+          <div class="stat-item">
+            <strong>10K+</strong>
+            <span>Happy Travelers</span>
+          </div>
+          <div class="stat-item">
+            <strong>4.9</strong>
+            <span>Customer Rating</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-image-wrap">
+        <img src="images/hero-travel.jpg" alt="Snow-capped Himalayan peaks bathed in golden morning light" class="hero-img">
+      </div>
+    </section>
+
+    <!-- Popular destinations -->
+    <section id="destinations" class="destinations-section">
+      <div class="section-header">
+        <h2>Popular Destinations</h2>
+        <p>Handpicked getaways loved by travelers across India.</p>
+      </div>
+
+      <div class="destinations-grid">
+        <article class="destination-card">
+          <div class="card-img-wrap">
+            <img src="images/manali.jpg" alt="Snow-dusted pine slopes in Solang Valley near Manali">
+            <span class="card-badge">Popular</span>
+          </div>
+          <div class="card-body">
+            <div class="card-top">
+              <h3>Manali</h3>
+              <span class="card-rating">&#9733; 4.8</span>
+            </div>
+            <p class="card-location">Himachal Pradesh</p>
+            <p class="card-desc">Crisp mountain air, cedar forests, river valleys, and scenic Himalayan trekking trails.</p>
+            <div class="card-footer">
+              <div class="card-price">
+                <span>Starting from</span>
+                <strong>&#8377;8,999</strong>
+              </div>
+              <a href="#packages" class="btn-card">View Details</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="destination-card">
+          <div class="card-img-wrap">
+            <img src="images/goa.jpg" alt="Coconut palms along the Goa coastline at sunset">
+            <span class="card-badge">Trending</span>
+          </div>
+          <div class="card-body">
+            <div class="card-top">
+              <h3>Goa</h3>
+              <span class="card-rating">&#9733; 4.7</span>
+            </div>
+            <p class="card-location">India</p>
+            <p class="card-desc">Sunlit beaches, coastal forts, water sports, and laid-back tropical evenings by the sea.</p>
+            <div class="card-footer">
+              <div class="card-price">
+                <span>Starting from</span>
+                <strong>&#8377;11,499</strong>
+              </div>
+              <a href="#packages" class="btn-card">View Details</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="destination-card">
+          <div class="card-img-wrap">
+            <img src="images/jaipur.jpg" alt="Pink sandstone facade of Hawa Mahal in Jaipur">
+            <span class="card-badge">Best Seller</span>
+          </div>
+          <div class="card-body">
+            <div class="card-top">
+              <h3>Jaipur</h3>
+              <span class="card-rating">&#9733; 4.9</span>
+            </div>
+            <p class="card-location">Rajasthan</p>
+            <p class="card-desc">Grand hilltop forts, royal palaces, vibrant bazaars, and rich Rajasthani heritage.</p>
+            <div class="card-footer">
+              <div class="card-price">
+                <span>Starting from</span>
+                <strong>&#8377;7,499</strong>
+              </div>
+              <a href="#packages" class="btn-card">View Details</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Why choose ExploreX -->
+    <section id="about" class="features-section">
+      <div class="section-header">
+        <h2>Why Choose ExploreX?</h2>
+        <p>Everything you need for a smooth, memorable trip from start to finish.</p>
+      </div>
+
+      <div class="features-grid">
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">&#128197;</div>
+          <h3>Easy Booking</h3>
+          <p>Reserve stays, transport, and guided activities in minutes with instant trip confirmation.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">&#128176;</div>
+          <h3>Best Prices</h3>
+          <p>Transparent package pricing with seasonal offers and no unexpected last-minute fees.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">&#127757;</div>
+          <h3>Best Destinations</h3>
+          <p>Carefully selected routes, scenic stays, and authentic local experiences across every region.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Special offer banner -->
+    <section id="packages" class="offer-section">
+      <div class="offer-banner">
+        <div class="offer-content">
+          <h2>Your Next Adventure Starts Here!</h2>
+          <p>Get up to 30% OFF on your first travel booking.</p>
+          <a href="#newsletter" class="btn-offer">Book Your Trip</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section id="newsletter" class="newsletter-section">
+      <div class="newsletter-box">
+        <h2>Get Travel Inspiration</h2>
+        <p>Receive destination guides, seasonal itineraries, and member-only travel deals straight in your inbox.</p>
+
+        <form class="newsletter-form" action="#newsletter" method="get">
+          <label for="newsletter-email" class="visually-hidden">Email address</label>
+          <input
+            type="email"
+            id="newsletter-email"
+            name="email"
+            placeholder="Enter your email address"
+            autocomplete="email"
+            required
+          >
+          <button type="submit" class="btn-subscribe">Subscribe</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <a href="#home" class="footer-logo">Explore<span>X</span></a>
+        <p>Crafting memorable adventures across mountains, coastlines, and heritage cities with trusted local experiences.</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#destinations">Destinations</a></li>
+          <li><a href="#packages">Packages</a></li>
+          <li><a href="#about">About Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Contact Us</h3>
+        <ul>
+          <li>Email: <a href="mailto:hello@explorex.in">hello@explorex.in</a></li>
+          <li>Phone: <a href="tel:+919876543210">+91 98765 43210</a></li>
+          <li>Chandigarh, India</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 ExploreX Travel &amp; Adventure. Designed &amp; built by Hitagya Jain.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
