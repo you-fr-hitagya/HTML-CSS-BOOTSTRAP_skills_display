@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eventify - Discover Events. Create Memories.</title>
+
+  <!-- Google Font: Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 1. Navbar -->
+  <nav class="navbar navbar-expand-lg bg-white border-bottom sticky-top py-3">
+    <div class="container">
+      <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="#home">
+        <i class="bi bi-calendar-event-fill text-primary fs-4"></i>
+        <span>Eventify</span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" href="#home">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#events">Explore Events</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#categories">Categories</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#about">About Us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#contact">Contact</a>
+          </li>
+        </ul>
+
+        <div class="d-flex gap-2">
+          <button type="button" class="btn btn-outline-primary" data-bs-toggle="modal" data-bs-target="#loginModal">Login</button>
+          <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#signupModal">Create Account</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 2. Hero Section -->
+  <section id="home" class="hero-section py-5">
+    <div class="container py-lg-4">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-6">
+          <span class="badge bg-primary bg-opacity-10 text-primary px-3 py-2 rounded-pill mb-3">
+            Your Event Discovery Partner
+          </span>
+          <h1 class="display-5 fw-bold mb-3">
+            Discover Events. <span class="text-primary">Create Memories.</span>
+          </h1>
+          <p class="lead text-muted mb-4">
+            Find the best concerts, tech workshops, business conferences, marathons, and food festivals happening near you. Check ticket prices and book your spot in minutes.
+          </p>
+          <div class="d-flex flex-wrap gap-3">
+            <a href="#events" class="btn btn-primary btn-lg px-4">Explore Events</a>
+            <a href="#organizer" class="btn btn-outline-primary btn-lg px-4">Host an Event</a>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <img src="images/hero-event.jpg" alt="Live music concert crowd with stage lights" class="img-fluid rounded-4 shadow-lg hero-img w-100">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Explore Events by Category -->
+  <section id="categories" class="py-5 bg-white">
+    <div class="container py-lg-3">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold">Explore Events by Category</h2>
+        <p class="text-muted">Browse events based on what you love doing most.</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-lg-4 col-md-6">
+          <div class="card category-card h-100 border-0 shadow-sm p-4">
+            <div class="category-icon bg-primary bg-opacity-10 text-primary mb-3">
+              <i class="bi bi-music-note-beamed"></i>
+            </div>
+            <h3 class="h5 fw-bold">Music &amp; Concerts</h3>
+            <p class="text-muted small mb-0">Live music nights, indie bands, and stadium festivals.</p>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+          <div class="card category-card h-100 border-0 shadow-sm p-4">
+            <div class="category-icon bg-secondary bg-opacity-25 text-dark mb-3">
+              <i class="bi bi-laptop"></i>
+            </div>
+            <h3 class="h5 fw-bold">Technology &amp; Workshops</h3>
+            <p class="text-muted small mb-0">Coding bootcamps, tech talks, and hands-on sessions.</p>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+          <div class="card category-card h-100 border-0 shadow-sm p-4">
+            <div class="category-icon bg-info bg-opacity-10 text-info mb-3">
+              <i class="bi bi-briefcase-fill"></i>
+            </div>
+            <h3 class="h5 fw-bold">Business Conferences</h3>
+            <p class="text-muted small mb-0">Startup meetups, founder panels, and networking.</p>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+          <div class="card category-card h-100 border-0 shadow-sm p-4">
+            <div class="category-icon bg-success bg-opacity-10 text-success mb-3">
+              <i class="bi bi-trophy-fill"></i>
+            </div>
+            <h3 class="h5 fw-bold">Sports Events</h3>
+            <p class="text-muted small mb-0">City marathons, fitness runs, and local tournaments.</p>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+          <div class="card category-card h-100 border-0 shadow-sm p-4">
+            <div class="category-icon bg-danger bg-opacity-10 text-danger mb-3">
+              <i class="bi bi-palette-fill"></i>
+            </div>
+            <h3 class="h5 fw-bold">Art &amp; Entertainment</h3>
+            <p class="text-muted small mb-0">Art exhibitions, theatre shows, and comedy nights.</p>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+          <div class="card category-card h-100 border-0 shadow-sm p-4">
+            <div class="category-icon bg-warning bg-opacity-25 text-dark mb-3">
+              <i class="bi bi-cup-hot-fill"></i>
+            </div>
+            <h3 class="h5 fw-bold">Food Festivals</h3>
+            <p class="text-muted small mb-0">Street food carnivals, pop-up stalls, and tastings.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Upcoming Events -->
+  <section id="events" class="py-5 bg-light">
+    <div class="container py-lg-3">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold">Upcoming Events</h2>
+        <p class="text-muted">Check out the top events happening across nearby cities.</p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Event 1 -->
+        <div class="col-lg-4 col-md-6">
+          <div class="card event-card h-100 border-0 shadow-sm">
+            <div class="position-relative">
+              <img src="images/event-tech.jpg" class="card-img-top event-img" alt="Tech Innovators Summit">
+              <span class="badge bg-primary position-absolute top-0 start-0 m-3">Technology</span>
+              <div class="date-box position-absolute top-0 end-0 m-3 text-center rounded">
+                <small class="d-block fw-bold text-primary">MAY</small>
+                <span class="fw-bold fs-5">18</span>
+              </div>
+            </div>
+            <div class="card-body d-flex flex-column p-4">
+              <h3 class="h5 fw-bold mb-3">Tech Innovators Summit – Chandigarh</h3>
+              <p class="text-muted small mb-2">
+                <i class="bi bi-clock me-2 text-primary"></i>10:00 AM – 5:00 PM
+              </p>
+              <p class="text-muted small mb-4">
+                <i class="bi bi-geo-alt me-2 text-primary"></i>Tagore Theatre, Sector 18, Chandigarh
+              </p>
+              <div class="d-flex justify-content-between align-items-center mt-auto pt-3 border-top">
+                <span class="fw-bold fs-5">₹799</span>
+                <button type="button" class="btn btn-primary btn-sm px-3 register-btn" data-bs-toggle="modal" data-bs-target="#registerModal" data-event="Tech Innovators Summit – Chandigarh" data-price="₹799">
+                  Register Now
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Event 2 -->
+        <div class="col-lg-4 col-md-6">
+          <div class="card event-card h-100 border-0 shadow-sm">
+            <div class="position-relative">
+              <img src="images/event-music.jpg" class="card-img-top event-img" alt="Summer Music Festival">
+              <span class="badge bg-secondary text-dark position-absolute top-0 start-0 m-3">Music</span>
+              <div class="date-box position-absolute top-0 end-0 m-3 text-center rounded">
+                <small class="d-block fw-bold text-primary">JUN</small>
+                <span class="fw-bold fs-5">02</span>
+              </div>
+            </div>
+            <div class="card-body d-flex flex-column p-4">
+              <h3 class="h5 fw-bold mb-3">Summer Music Festival – Delhi</h3>
+              <p class="text-muted small mb-2">
+                <i class="bi bi-clock me-2 text-primary"></i>5:30 PM – 11:00 PM
+              </p>
+              <p class="text-muted small mb-4">
+                <i class="bi bi-geo-alt me-2 text-primary"></i>JLN Stadium Grounds, New Delhi
+              </p>
+              <div class="d-flex justify-content-between align-items-center mt-auto pt-3 border-top">
+                <span class="fw-bold fs-5">₹1,499</span>
+                <button type="button" class="btn btn-primary btn-sm px-3 register-btn" data-bs-toggle="modal" data-bs-target="#registerModal" data-event="Summer Music Festival – Delhi" data-price="₹1,499">
+                  Register Now
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Event 3 -->
+        <div class="col-lg-4 col-md-6">
+          <div class="card event-card h-100 border-0 shadow-sm">
+            <div class="position-relative">
+              <img src="images/event-startup.jpg" class="card-img-top event-img" alt="Startup Growth Conference">
+              <span class="badge bg-info text-dark position-absolute top-0 start-0 m-3">Business</span>
+              <div class="date-box position-absolute top-0 end-0 m-3 text-center rounded">
+                <small class="d-block fw-bold text-primary">JUN</small>
+                <span class="fw-bold fs-5">14</span>
+              </div>
+            </div>
+            <div class="card-body d-flex flex-column p-4">
+              <h3 class="h5 fw-bold mb-3">Startup Growth Conference – Gurugram</h3>
+              <p class="text-muted small mb-2">
+                <i class="bi bi-clock me-2 text-primary"></i>9:30 AM – 6:00 PM
+              </p>
+              <p class="text-muted small mb-4">
+                <i class="bi bi-geo-alt me-2 text-primary"></i>CyberHub Convention Center, Gurugram
+              </p>
+              <div class="d-flex justify-content-between align-items-center mt-auto pt-3 border-top">
+                <span class="fw-bold fs-5">₹1,199</span>
+                <button type="button" class="btn btn-primary btn-sm px-3 register-btn" data-bs-toggle="modal" data-bs-target="#registerModal" data-event="Startup Growth Conference – Gurugram" data-price="₹1,199">
+                  Register Now
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Event 4 -->
+        <div class="col-lg-4 col-md-6">
+          <div class="card event-card h-100 border-0 shadow-sm">
+            <div class="position-relative">
+              <img src="images/event-marathon.jpg" class="card-img-top event-img" alt="City Marathon 2026">
+              <span class="badge bg-success position-absolute top-0 start-0 m-3">Sports</span>
+              <div class="date-box position-absolute top-0 end-0 m-3 text-center rounded">
+                <small class="d-block fw-bold text-primary">JUL</small>
+                <span class="fw-bold fs-5">05</span>
+              </div>
+            </div>
+            <div class="card-body d-flex flex-column p-4">
+              <h3 class="h5 fw-bold mb-3">City Marathon 2026 – Chandigarh</h3>
+              <p class="text-muted small mb-2">
+                <i class="bi bi-clock me-2 text-primary"></i>5:30 AM – 10:30 AM
+              </p>
+              <p class="text-muted small mb-4">
+                <i class="bi bi-geo-alt me-2 text-primary"></i>Sukhna Lake Promenade, Chandigarh
+              </p>
+              <div class="d-flex justify-content-between align-items-center mt-auto pt-3 border-top">
+                <span class="fw-bold fs-5">₹499</span>
+                <button type="button" class="btn btn-primary btn-sm px-3 register-btn" data-bs-toggle="modal" data-bs-target="#registerModal" data-event="City Marathon 2026 – Chandigarh" data-price="₹499">
+                  Register Now
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Event 5 -->
+        <div class="col-lg-4 col-md-6">
+          <div class="card event-card h-100 border-0 shadow-sm">
+            <div class="position-relative">
+              <img src="images/event-art.jpg" class="card-img-top event-img" alt="Creative Arts Exhibition">
+              <span class="badge bg-danger position-absolute top-0 start-0 m-3">Art &amp; Culture</span>
+              <div class="date-box position-absolute top-0 end-0 m-3 text-center rounded">
+                <small class="d-block fw-bold text-primary">JUL</small>
+                <span class="fw-bold fs-5">19</span>
+              </div>
+            </div>
+            <div class="card-body d-flex flex-column p-4">
+              <h3 class="h5 fw-bold mb-3">Creative Arts Exhibition – Jaipur</h3>
+              <p class="text-muted small mb-2">
+                <i class="bi bi-clock me-2 text-primary"></i>11:00 AM – 8:00 PM
+              </p>
+              <p class="text-muted small mb-4">
+                <i class="bi bi-geo-alt me-2 text-primary"></i>Jawahar Kala Kendra, Jaipur
+              </p>
+              <div class="d-flex justify-content-between align-items-center mt-auto pt-3 border-top">
+                <span class="fw-bold fs-5">₹349</span>
+                <button type="button" class="btn btn-primary btn-sm px-3 register-btn" data-bs-toggle="modal" data-bs-target="#registerModal" data-event="Creative Arts Exhibition – Jaipur" data-price="₹349">
+                  Register Now
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Event 6 -->
+        <div class="col-lg-4 col-md-6">
+          <div class="card event-card h-100 border-0 shadow-sm">
+            <div class="position-relative">
+              <img src="images/event-food.jpg" class="card-img-top event-img" alt="Street Food Carnival">
+              <span class="badge bg-warning text-dark position-absolute top-0 start-0 m-3">Food Festival</span>
+              <div class="date-box position-absolute top-0 end-0 m-3 text-center rounded">
+                <small class="d-block fw-bold text-primary">AUG</small>
+                <span class="fw-bold fs-5">09</span>
+              </div>
+            </div>
+            <div class="card-body d-flex flex-column p-4">
+              <h3 class="h5 fw-bold mb-3">Street Food Carnival – Ambala</h3>
+              <p class="text-muted small mb-2">
+                <i class="bi bi-clock me-2 text-primary"></i>4:00 PM – 10:30 PM
+              </p>
+              <p class="text-muted small mb-4">
+                <i class="bi bi-geo-alt me-2 text-primary"></i>Subhash Park Grounds, Ambala Cantt
+              </p>
+              <div class="d-flex justify-content-between align-items-center mt-auto pt-3 border-top">
+                <span class="fw-bold fs-5">₹199</span>
+                <button type="button" class="btn btn-primary btn-sm px-3 register-btn" data-bs-toggle="modal" data-bs-target="#registerModal" data-event="Street Food Carnival – Ambala" data-price="₹199">
+                  Register Now
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Event of the Month -->
+  <section id="featured" class="py-5 bg-white">
+    <div class="container py-lg-3">
+      <div class="featured-box rounded-4 overflow-hidden shadow">
+        <div class="row g-0 align-items-center">
+          <div class="col-lg-6">
+            <img src="images/featured-event.jpg" alt="Sonic Horizon Live Concert" class="img-fluid w-100 featured-img">
+          </div>
+          <div class="col-lg-6 p-4 p-lg-5">
+            <span class="badge bg-secondary text-dark px-3 py-2 rounded-pill mb-3">
+              <i class="bi bi-star-fill me-1"></i> Event of the Month
+            </span>
+            <h2 class="fw-bold mb-3">Sonic Horizon Live Gala 2026</h2>
+            <p class="text-muted mb-4">
+              Join thousands of music fans for an unforgettable night featuring top live bands, laser light shows, and open-air food lounges.
+            </p>
+            <p class="mb-2 small">
+              <i class="bi bi-calendar3 text-primary me-2"></i><strong>Date:</strong> August 22, 2026 at 7:00 PM
+            </p>
+            <p class="mb-4 small">
+              <i class="bi bi-geo-alt-fill text-primary me-2"></i><strong>Venue:</strong> Indira Gandhi Arena, New Delhi
+            </p>
+            <div class="d-flex align-items-center justify-content-between pt-3 border-top">
+              <div>
+                <small class="text-muted d-block">Ticket Price</small>
+                <span class="fw-bold fs-3 text-primary">₹1,999</span>
+              </div>
+              <button type="button" class="btn btn-primary btn-lg px-4 register-btn" data-bs-toggle="modal" data-bs-target="#registerModal" data-event="Sonic Horizon Live Gala 2026" data-price="₹1,999">
+                Book Tickets
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Why Choose Eventify? -->
+  <section id="about" class="py-5 bg-light">
+    <div class="container py-lg-3">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold">Why Choose Eventify?</h2>
+        <p class="text-muted">Simple, reliable, and built for everyone who loves live events.</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-lg-3 col-md-6">
+          <div class="card why-card h-100 border-0 shadow-sm p-4 text-center">
+            <div class="why-icon mx-auto mb-3">
+              <i class="bi bi-lightning-charge-fill"></i>
+            </div>
+            <h3 class="h5 fw-bold">Easy Online Registration</h3>
+            <p class="text-muted small mb-0">Sign up and book your event pass online in just a few clicks.</p>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+          <div class="card why-card h-100 border-0 shadow-sm p-4 text-center">
+            <div class="why-icon mx-auto mb-3">
+              <i class="bi bi-patch-check-fill"></i>
+            </div>
+            <h3 class="h5 fw-bold">Verified Event Organizers</h3>
+            <p class="text-muted small mb-0">Every organizer on Eventify is checked so you can book safely.</p>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+          <div class="card why-card h-100 border-0 shadow-sm p-4 text-center">
+            <div class="why-icon mx-auto mb-3">
+              <i class="bi bi-grid-fill"></i>
+            </div>
+            <h3 class="h5 fw-bold">Multiple Event Categories</h3>
+            <p class="text-muted small mb-0">Explore concerts, workshops, sports, art shows, and food fests.</p>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+          <div class="card why-card h-100 border-0 shadow-sm p-4 text-center">
+            <div class="why-icon mx-auto mb-3">
+              <i class="bi bi-shield-lock-fill"></i>
+            </div>
+            <h3 class="h5 fw-bold">Secure Ticket Booking</h3>
+            <p class="text-muted small mb-0">Safe checkout with instant digital ticket confirmation.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Become an Event Organizer -->
+  <section id="organizer" class="py-5 bg-white">
+    <div class="container">
+      <div class="organizer-banner rounded-4 p-4 p-md-5 text-white shadow">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-8">
+            <h2 class="fw-bold mb-2">Have an Event to Organize?</h2>
+            <p class="lead mb-0">
+              Bring your ideas to life. Create, promote, and manage your events with Eventify.
+            </p>
+          </div>
+          <div class="col-lg-4 text-lg-end">
+            <button type="button" class="btn btn-secondary btn-lg px-4 fw-semibold" data-bs-toggle="modal" data-bs-target="#organizerModal">
+              Start Organizing
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Newsletter & Footer -->
+  <section class="py-5 bg-light border-top">
+    <div class="container text-center">
+      <div class="row justify-content-center">
+        <div class="col-lg-6">
+          <h2 class="fw-bold mb-2">Never Miss an Event!</h2>
+          <p class="text-muted mb-4">Subscribe to our newsletter for weekly event updates and special ticket offers.</p>
+
+          <form id="newsletterForm">
+            <div class="input-group input-group-lg">
+              <input type="email" id="newsletterEmail" class="form-control" placeholder="Enter your email address" required>
+              <button class="btn btn-primary px-4" type="submit">Subscribe</button>
+            </div>
+            <div id="newsletterMsg" class="small mt-2"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contact" class="footer-section text-white pt-5 pb-4">
+    <div class="container">
+      <div class="row g-4 pb-4 border-bottom border-secondary border-opacity-25">
+        <div class="col-lg-4 col-md-6">
+          <h3 class="h4 fw-bold mb-3 d-flex align-items-center gap-2">
+            <i class="bi bi-calendar-event-fill text-secondary"></i> Eventify
+          </h3>
+          <p class="text-white-50 small">
+            Eventify helps you discover corporate events, music festivals, workshops, conferences, and local gatherings across India.
+          </p>
+        </div>
+
+        <div class="col-lg-2 col-md-6">
+          <h4 class="h6 fw-bold mb-3">Quick Links</h4>
+          <ul class="list-unstyled footer-links small">
+            <li class="mb-2"><a href="#home">Home</a></li>
+            <li class="mb-2"><a href="#events">Explore Events</a></li>
+            <li class="mb-2"><a href="#categories">Categories</a></li>
+            <li class="mb-2"><a href="#about">About Us</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+          <h4 class="h6 fw-bold mb-3">Event Categories</h4>
+          <ul class="list-unstyled footer-links small">
+            <li class="mb-2"><a href="#categories">Music &amp; Concerts</a></li>
+            <li class="mb-2"><a href="#categories">Technology &amp; Workshops</a></li>
+            <li class="mb-2"><a href="#categories">Business Conferences</a></li>
+            <li class="mb-2"><a href="#categories">Sports &amp; Food Festivals</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+          <h4 class="h6 fw-bold mb-3">Contact Info</h4>
+          <p class="text-white-50 small mb-2"><i class="bi bi-envelope me-2 text-secondary"></i>hello@eventify.in</p>
+          <p class="text-white-50 small mb-2"><i class="bi bi-telephone me-2 text-secondary"></i>+91 98765 43210</p>
+          <p class="text-white-50 small mb-3"><i class="bi bi-geo-alt me-2 text-secondary"></i>Sector 17, Chandigarh, India</p>
+
+          <div class="d-flex gap-2">
+            <a href="#contact" class="social-link" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#contact" class="social-link" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+            <a href="#contact" class="social-link" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="#contact" class="social-link" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center text-white-50 small pt-3">
+        &copy; 2026 Eventify. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Event Registration Modal -->
+  <div class="modal fade" id="registerModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content border-0 shadow">
+        <div class="modal-header">
+          <h5 class="modal-title fw-bold">Register for Event</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <form id="bookingForm">
+          <div class="modal-body">
+            <p class="mb-1 fw-bold" id="selectedEventTitle">Event Name</p>
+            <p class="text-primary fw-semibold small mb-3" id="selectedEventPrice">Price</p>
+            <div class="mb-3">
+              <label for="userName" class="form-label">Full Name</label>
+              <input type="text" class="form-control" id="userName" required>
+            </div>
+            <div class="mb-3">
+              <label for="userEmail" class="form-label">Email Address</label>
+              <input type="email" class="form-control" id="userEmail" required>
+            </div>
+            <div class="mb-3">
+              <label for="ticketsQty" class="form-label">Tickets</label>
+              <select class="form-select" id="ticketsQty">
+                <option value="1">1 Ticket</option>
+                <option value="2">2 Tickets</option>
+                <option value="3">3 Tickets</option>
+                <option value="4">4 Tickets</option>
+              </select>
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-outline-primary" data-bs-dismiss="modal">Close</button>
+            <button type="submit" class="btn btn-primary">Confirm Booking</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Login Modal -->
+  <div class="modal fade" id="loginModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content border-0 shadow">
+        <div class="modal-header">
+          <h5 class="modal-title fw-bold">Login to Eventify</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <form>
+          <div class="modal-body">
+            <div class="mb-3">
+              <label for="loginEmail" class="form-label">Email</label>
+              <input type="email" class="form-control" id="loginEmail" required>
+            </div>
+            <div class="mb-3">
+              <label for="loginPass" class="form-label">Password</label>
+              <input type="password" class="form-control" id="loginPass" required>
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-outline-primary" data-bs-dismiss="modal">Cancel</button>
+            <button type="submit" class="btn btn-primary">Login</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Create Account Modal -->
+  <div class="modal fade" id="signupModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content border-0 shadow">
+        <div class="modal-header">
+          <h5 class="modal-title fw-bold">Create Account</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <form>
+          <div class="modal-body">
+            <div class="mb-3">
+              <label for="signupName" class="form-label">Full Name</label>
+              <input type="text" class="form-control" id="signupName" required>
+            </div>
+            <div class="mb-3">
+              <label for="signupEmail" class="form-label">Email</label>
+              <input type="email" class="form-control" id="signupEmail" required>
+            </div>
+            <div class="mb-3">
+              <label for="signupPass" class="form-label">Password</label>
+              <input type="password" class="form-control" id="signupPass" required>
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-outline-primary" data-bs-dismiss="modal">Cancel</button>
+            <button type="submit" class="btn btn-primary">Create Account</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Organizer Modal -->
+  <div class="modal fade" id="organizerModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content border-0 shadow">
+        <div class="modal-header">
+          <h5 class="modal-title fw-bold">Start Organizing</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <form>
+          <div class="modal-body">
+            <div class="mb-3">
+              <label for="eventTitleInput" class="form-label">Event Name</label>
+              <input type="text" class="form-control" id="eventTitleInput" required>
+            </div>
+            <div class="mb-3">
+              <label for="orgEmailInput" class="form-label">Your Email</label>
+              <input type="email" class="form-control" id="orgEmailInput" required>
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-outline-primary" data-bs-dismiss="modal">Cancel</button>
+            <button type="submit" class="btn btn-secondary">Submit Event</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5.3 JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    // Pass selected event name & price to registration modal
+    const registerBtns = document.querySelectorAll('.register-btn');
+    const eventTitleEl = document.getElementById('selectedEventTitle');
+    const eventPriceEl = document.getElementById('selectedEventPrice');
+
+    registerBtns.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        eventTitleEl.textContent = btn.getAttribute('data-event');
+        eventPriceEl.textContent = 'Ticket Price: ' + btn.getAttribute('data-price');
+      });
+    });
+
+    // Simple newsletter message
+    const newsletterForm = document.getElementById('newsletterForm');
+    const newsletterMsg = document.getElementById('newsletterMsg');
+
+    newsletterForm.addEventListener('submit', function (e) {
+      e.preventDefault();
+      newsletterMsg.textContent = 'Thanks for subscribing! We will send you the latest event updates.';
+      newsletterMsg.className = 'small mt-2 text-success fw-semibold';
+      newsletterForm.reset();
+    });
+
+    // Simple booking confirmation
+    const bookingForm = document.getElementById('bookingForm');
+    bookingForm.addEventListener('submit', function (e) {
+      e.preventDefault();
+      alert('Booking confirmed for ' + eventTitleEl.textContent + '!');
+      bookingForm.reset();
+    });
+  </script>
+
+</body>
+</html>
